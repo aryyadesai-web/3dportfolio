@@ -1,10 +1,5 @@
 ARYA DESAI — DEVELOPER PORTFOLIO
 
-HOW TO RUN
-1. Extract this ZIP.
-2. Open the AryaPortfolio folder in VS Code.
-3. Open index.html with Live Server, or open index.html directly in a browser.
-
 TECHNOLOGIES
 HTML5, CSS3, JavaScript and jQuery. The jQuery library is loaded from its public CDN.
 
