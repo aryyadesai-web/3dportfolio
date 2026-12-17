@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arya Desai — Computer Science Engineering student, developer and creative problem solver." />
+  <title>Arya Desai | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">arya<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav class="nav-links">
+      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="resume-link" href="resume.html">Resume <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEERING STUDENT</p>
+        <p class="hello">Hey, I'm Arya <span class="wave">✦</span></p>
+        <h1>Web <em>developer.</em></h1>
+        <p class="hero-desc">I build fast, thoughtful websites and playful digital experiences. Exploring web development, AI and computer vision — one idea at a time.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#work">Hire me <span>↗</span></a><a class="text-btn" href="#contact">Let's connect <span>↗</span></a></div>
+        <div class="hero-meta"><span>BASED IN INDIA</span><span>OPEN TO LEARNING & COLLABORATION</span></div>
+      </div>
+      <div class="hero-art" id="heroArt" aria-label="Decorative interactive developer workspace">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glow-ball"></div>
+        <div class="float-chip chip-react">◈ <small>WEB</small></div>
+        <div class="float-chip chip-code">&lt;/&gt;</div>
+        <div class="float-chip chip-python">Py</div>
+        <div class="float-chip chip-ai">✳ <small>AI</small></div>
+        <img class="hero-mascot" src="assets/arya-mascot.png" alt="Arya's 3D developer mascot" />
+        <div class="laptop-scene">
+          <div class="laptop-screen"><div class="screen-top"><i></i><i></i><i></i><span>arya.dev / workspace</span></div><div class="code-window"><p><b>01</b> <span class="pink">const</span> <span class="mint">developer</span> = {</p><p><b>02</b> &nbsp; curious: <span class="gold">true</span>,</p><p><b>03</b> &nbsp; creative: <span class="gold">true</span>,</p><p><b>04</b> &nbsp; learning: <span class="gold">"always"</span></p><p><b>05</b> };</p><div class="terminal-line">$ building something meaningful<span class="cursor">_</span></div></div></div>
+          <div class="laptop-base"><div class="trackpad"></div></div>
+        </div>
+        <div class="art-caption"><span class="spark">✦</span> CREATIVE MIND. PRACTICAL BUILDER.</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>A curious mind.<br><em>A maker at heart.</em></h2></div>
+      <div class="about-layout">
+        <div class="about-copy">
+          <p class="about-lead">Hey, I’m Arya Asween Desai — a Computer Science student who enjoys giving ideas a life of their own, from the first sketch to the final interaction.</p>
+          <div class="about-detail"><p>Some days I’m shaping a clean interface; other days I’m experimenting with computer vision, AI or a tiny interaction that makes a website feel alive.</p><p>I like the space where creativity meets code. I learn by building, breaking things, trying again and turning each experiment into something useful.</p><a class="underlined-link" href="resume.html">Explore my journey <span>↗</span></a></div>
+          <div class="about-tags"><span>CREATIVE THINKER</span><span>CURIOUS BUILDER</span><span>ALWAYS LEARNING</span></div>
+        </div>
+        <div class="about-avatar-wrap"><div class="avatar-aura"></div><img class="about-avatar" src="assets/arya-mascot.png" alt="3D illustrated portrait of Arya"/><span class="avatar-note">A LITTLE CREATIVE<br><b>ENERGY.</b></span><span class="avatar-orbit orbit-a"></span><span class="avatar-orbit orbit-b"></span></div>
+      </div>
+      <div class="stat-strip"><div><strong>05<span>+</span></strong><small>PROJECTS & EXPERIMENTS</small></div><div><strong> CSE </strong><small>ENGINEERING</small></div><div><strong>∞</strong><small>THINGS TO LEARN</small></div></div>
+    </section>
+
+    <section class="skills-scroll" id="skills" aria-label="My tools and technologies">
+      <div class="tools-sticky">
+        <div class="tools-heading"><p class="eyebrow">02 / MY TOOLKIT</p><h2>My tools.<br><em>My playground.</em></h2><p class="tools-instruction">Keep scrolling to reveal the tools I work with.</p></div>
+        <div class="tool-stage" id="toolStage">
+          <div class="tool-orbit orbit-back"></div><div class="tool-orbit orbit-front"></div>
+          <div class="tool-arc" aria-hidden="true"></div>
+          <div class="tool-tiles">
+            <article class="tool-tile" data-tool="0"><span class="tool-symbol python">Py</span><b>Python</b><small>PROGRAMMING</small></article>
+            <article class="tool-tile" data-tool="1"><span class="tool-symbol java">♨</span><b>Java</b><small>PROGRAMMING</small></article>
+            <article class="tool-tile" data-tool="2"><span class="tool-symbol c-lang">C</span><b>C</b><small>PROGRAMMING</small></article>
+            <article class="tool-tile" data-tool="3"><span class="tool-symbol html">5</span><b>HTML</b><small>WEB</small></article>
+            <article class="tool-tile" data-tool="4"><span class="tool-symbol css">3</span><b>CSS</b><small>WEB</small></article>
+            <article class="tool-tile" data-tool="5"><span class="tool-symbol js">JS</span><b>JavaScript</b><small>WEB</small></article>
+            <article class="tool-tile" data-tool="6"><span class="tool-symbol cv">◎</span><b>OpenCV</b><small>COMPUTER VISION</small></article>
+            <article class="tool-tile" data-tool="7"><span class="tool-symbol mp">◉</span><b>MediaPipe</b><small>COMPUTER VISION</small></article>
+            <article class="tool-tile" data-tool="8"><span class="tool-symbol np">№</span><b>NumPy</b><small>PYTHON LIBRARY</small></article>
+            <article class="tool-tile" data-tool="9"><span class="tool-symbol git">⌘</span><b>Git & GitHub</b><small>WORKFLOW</small></article>
+          </div>
+          <div class="developer-figure" id="developerFigure" aria-label="3D illustrated portrait of Arya">
+            <div class="figure-aura"></div>
+            <img class="tool-avatar-image" src="assets/arya-mascot.png" alt="Arya's 3D avatar"/>
+            <div class="figure-caption"><span>ARYA.DESAI</span><small>LEARNING • BUILDING • REPEATING</small></div>
+          </div>
+          <div class="tool-progress"><span>SCROLL TO EXPLORE</span><div class="progress-track"><i id="toolProgress"></i></div><b id="toolCount">00 / 10</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="work-heading"><div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I’ve been<br><em>building.</em></h2></div><p class="work-hint">Experiments, interfaces<br>and ideas brought to life. <span>SCROLL DOWN TO EXPLORE ↓</span></p></div>
+      <div class="project-list" aria-label="Projects, listed vertically">
+        <article class="project-card project-one"><div class="project-visual visual-air"><span class="visual-orbit"></span><span class="visual-cursor">＋</span><span class="visual-label">GESTURE / INPUT</span><div class="gesture-hand">✋</div><span class="visual-code">AIR / CANVAS</span></div><div class="project-info"><div class="project-top"><span>01 / COMPUTER VISION</span><span>EXPERIMENT</span></div><h3>AirCanvas</h3><p>Exploring touch-free interaction through hand gestures using computer vision.</p><div class="tags"><span>Python</span><span>MediaPipe</span><span>OpenCV</span></div></div></article>
+        <article class="project-card project-two"><div class="project-visual visual-aura"><div class="aura-orb"></div><span class="aura-word">AURA</span><span class="visual-label">PERSONAL PRODUCTIVITY</span><span class="aura-bars"><i></i><i></i><i></i><i></i><i></i></span></div><div class="project-info"><div class="project-top"><span>02 / WEB APPLICATION</span><span>PROJECT</span></div><h3>AURA</h3><p>A productivity-focused interface concept with dashboards and an AI assistant integration.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span></div></div></article>
+        <article class="project-card project-three"><div class="project-visual visual-build"><div class="house-shape">⌂</div><span class="build-cost">BUILD / WISE</span><span class="visual-label">SMART HOUSE ESTIMATOR</span><div class="build-lines"></div></div><div class="project-info"><div class="project-top"><span>03 / FULL-STACK CONCEPT</span><span>PROJECT</span></div><h3>BuildWise</h3><p>A smart house construction cost estimation and material recommendation project.</p><div class="tags"><span>React</span><span>FastAPI</span><span>Python</span></div></div></article>
+        <article class="project-card project-four"><div class="project-visual visual-anhelo"><span class="anhelo-mark">a.</span><span class="visual-label">A DIGITAL SPACE</span><span class="anhelo-caption">ANHELO</span><div class="anhelo-circle"></div></div><div class="project-info"><div class="project-top"><span>04 / UI DESIGN</span><span>PROJECT</span></div><h3>Anhelo</h3><p>A progressive web app concept with a clean sign-in experience and dashboard direction.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <article class="project-card project-five"><div class="project-visual visual-saksham"><span class="scan-corner"></span><span class="scan-label">LIVE / MONITOR</span><div class="scan-circle">⌖</div><span class="scan-foot">SURVEILLANCE DASHBOARD</span></div><div class="project-info"><div class="project-top"><span>05 / FRONTEND DASHBOARD</span><span>PROJECT</span></div><h3>SAKSHAM</h3><p>A surveillance and violations dashboard interface developed with a React-based frontend.</p><div class="tags"><span>React</span><span>TypeScript</span><span>CSS</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="experience section-wrap" id="experience">
+      <div class="work-heading"><div class="section-heading"><p class="eyebrow">04 / EXPERIENCE</p><h2>Where I’ve<br><em>learned by doing.</em></h2></div><p class="work-hint">Learning, contributing<br>and building along the way.</p></div>
+      <div class="experience-grid">
+        <article class="experience-card"><div class="experience-top"><span>01 / INTERNSHIP</span><span class="experience-mark">✳</span></div><p class="experience-date">90-DAY PROGRAM</p><h3>Unity Development Intern</h3><p>Completed a 90-day internship with SangamOne, exploring Unity and building an understanding of interactive development and physics simulations.</p><div class="tags"><span>Unity</span><span>Game Development</span><span>Simulation</span></div></article>
+        <article class="experience-card"><div class="experience-top"><span>02 / PROJECT CONTRIBUTION</span><span class="experience-mark">⌘</span></div><p class="experience-date">FRONTEND DEVELOPMENT</p><h3>SAKSHAM Dashboard</h3><p>Developed the frontend dashboard for a surveillance and violations project, focusing on the user interface and dashboard experience.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span></div></article>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact"><div class="contact-panel"><p class="eyebrow">05 / HAVE AN IDEA?</p><h2>Let's make<br>something <em>useful.</em></h2><p>I’m always interested in learning, collaborating and exploring new ideas. Feel free to reach out.</p><div class="contact-actions"><a class="primary-btn" href="mailto:your.email@example.com">Email me <span>↗</span></a><a class="text-btn" href="https://github.com/aryyadesai-web" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div><span class="contact-decoration">✳</span></div></section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home">arya<span>.</span></a><span>DESIGNED & BUILT WITH CURIOSITY</span><span>© <span id="year"></span> ARYA DESAI</span></footer>
+</body>
+</html>
